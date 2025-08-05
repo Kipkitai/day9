@@ -1,0 +1,49 @@
+#submit {
+    width: 150px;
+    height: 40px;
+    background-color: green;
+    border:none;
+    border-radius: 7px;
+    color:white;
+    cursor: pointer;
+
+}
+#submit:hover {
+opacity:0.8;
+background-color: red;
+width: 120px;
+height: 30px
+}
+ #login {
+    width: 150px;
+    height: 40px;
+    background-color: green;
+    border:none;
+    border-radius: 7px;
+    color:white;
+    cursor: pointer;
+ }
+
+ #main {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+ }
+ #get {
+    width:200px;
+    height:30px;
+    background-color: black;
+    border:none;
+    color:white;
+    border-radius: 5px;
+    cursor: pointer;
+
+ }
+ #picture {
+    width: 250px;
+    height:200px;
+    object-fit: cover;
+    margin-top:20px;
+ }
